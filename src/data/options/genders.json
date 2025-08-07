@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "Id": 15,
+    "STCode": "F",
+    "STDescription": "FEMALE",
+    "Section": 2,
+    "Status": 0
+  },
+  {
+    "id": 2,
+    "Id": 28,
+    "STCode": "M",
+    "STDescription": "MALE",
+    "Section": 2,
+    "Status": 0
+  }
+]

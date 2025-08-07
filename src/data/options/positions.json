@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "LevelCode": "1",
+    "PositionLevel": "Entry Level"
+  },
+  {
+    "id": 2,
+    "LevelCode": "2",
+    "PositionLevel": "Mid-Level/Supervisory/Management"
+  },
+  {
+    "id": 3,
+    "LevelCode": "3",
+    "PositionLevel": "Senior Level/Executive"
+  },
+  {
+    "id": 4,
+    "LevelCode": "4",
+    "PositionLevel": "Owner"
+  }
+]

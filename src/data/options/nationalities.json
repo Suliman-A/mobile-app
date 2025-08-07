@@ -1,0 +1,1017 @@
+[
+  {
+    "id": 1,
+    "CCode": "PH",
+    "Country": "PHILIPPINES - FILIPINO"
+  },
+  {
+    "id": 2,
+    "CCode": "AF",
+    "Country": "AFGHANISTAN - AFGHAN"
+  },
+  {
+    "id": 3,
+    "CCode": "AX",
+    "Country": "ALAND ISLANDS - ALANDISH"
+  },
+  {
+    "id": 4,
+    "CCode": "AL",
+    "Country": "ALBANIA - ALBANIAN"
+  },
+  {
+    "id": 5,
+    "CCode": "DZ",
+    "Country": "ALGERIA - ALGERIAN"
+  },
+  {
+    "id": 6,
+    "CCode": "AD",
+    "Country": "ANDORRA - ANDORRAN"
+  },
+  {
+    "id": 7,
+    "CCode": "AO",
+    "Country": "ANGOLA - ANGOLAN"
+  },
+  {
+    "id": 8,
+    "CCode": "AQ",
+    "Country": "ANTARCTICA - ANTARCTICAN"
+  },
+  {
+    "id": 9,
+    "CCode": "AG",
+    "Country": "ANTIGUA & BARBUDA - ANTIGUANS"
+  },
+  {
+    "id": 10,
+    "CCode": "AR",
+    "Country": "ARGENTINA - ARGENTINEAN"
+  },
+  {
+    "id": 11,
+    "CCode": "AM",
+    "Country": "ARMENIA - ARMENIAN"
+  },
+  {
+    "id": 12,
+    "CCode": "AU",
+    "Country": "AUSTRALIA - AUSTRALIAN"
+  },
+  {
+    "id": 13,
+    "CCode": "AT",
+    "Country": "AUSTRIA - AUSTRIAN"
+  },
+  {
+    "id": 14,
+    "CCode": "AZ",
+    "Country": "AZERBAIJAN - AZERBAIJANI"
+  },
+  {
+    "id": 15,
+    "CCode": "BS",
+    "Country": "BAHAMAS, THE - BAHAMIAN"
+  },
+  {
+    "id": 16,
+    "CCode": "BH",
+    "Country": "BAHRAIN - BAHRAINI"
+  },
+  {
+    "id": 17,
+    "CCode": "BD",
+    "Country": "BANGLADESH - BANGLADESHI"
+  },
+  {
+    "id": 18,
+    "CCode": "BB",
+    "Country": "BARBADOS - BARBADIAN"
+  },
+  {
+    "id": 19,
+    "CCode": "BY",
+    "Country": "BELARUS - BELARUSIAN"
+  },
+  {
+    "id": 20,
+    "CCode": "BE",
+    "Country": "BELGIUM - BELGIAN"
+  },
+  {
+    "id": 21,
+    "CCode": "BZ",
+    "Country": "BELIZE - BELIZEAN"
+  },
+  {
+    "id": 22,
+    "CCode": "BJ",
+    "Country": "BENIN - BENINESE"
+  },
+  {
+    "id": 23,
+    "CCode": "BM",
+    "Country": "BERMUDA - BERMUDAN"
+  },
+  {
+    "id": 24,
+    "CCode": "BT",
+    "Country": "BHUTAN - BHUTANESE"
+  },
+  {
+    "id": 25,
+    "CCode": "BO",
+    "Country": "BOLIVIA - BOLIVIAN"
+  },
+  {
+    "id": 26,
+    "CCode": "BA",
+    "Country": "BOSNIA AND HERZEGOVINA - BOSNIAN"
+  },
+  {
+    "id": 27,
+    "CCode": "BW",
+    "Country": "BOTSWANA - MOTSWANA"
+  },
+  {
+    "id": 28,
+    "CCode": "BR",
+    "Country": "BRAZIL - BRAZILIAN"
+  },
+  {
+    "id": 29,
+    "CCode": "BN",
+    "Country": "BRUNEI DARUSSALAM - BRUNEIAN"
+  },
+  {
+    "id": 30,
+    "CCode": "BG",
+    "Country": "BULGARIA - BULGARIAN"
+  },
+  {
+    "id": 31,
+    "CCode": "BF",
+    "Country": "BURKINA FASO - BURKINABE"
+  },
+  {
+    "id": 32,
+    "CCode": "BI",
+    "Country": "BURUNDI - BURUNDIAN"
+  },
+  {
+    "id": 33,
+    "CCode": "CV",
+    "Country": "CABO VERDE - CAPE VERDIAN"
+  },
+  {
+    "id": 34,
+    "CCode": "KH",
+    "Country": "CAMBODIA - CAMBODIAN"
+  },
+  {
+    "id": 35,
+    "CCode": "CM",
+    "Country": "CAMEROON - CAMEROONIAN"
+  },
+  {
+    "id": 36,
+    "CCode": "CA",
+    "Country": "CANADA - CANADIAN"
+  },
+  {
+    "id": 37,
+    "CCode": "CF",
+    "Country": "CENTRAL AFRICAN REPUBLIC - CENTRAL AFRICAN"
+  },
+  {
+    "id": 38,
+    "CCode": "TD",
+    "Country": "CHAD - CHADIAN"
+  },
+  {
+    "id": 39,
+    "CCode": "CL",
+    "Country": "CHILE - CHILEAN"
+  },
+  {
+    "id": 40,
+    "CCode": "CN",
+    "Country": "CHINA - CHINESE"
+  },
+  {
+    "id": 41,
+    "CCode": "CO",
+    "Country": "COLOMBIA - COLOMBIAN"
+  },
+  {
+    "id": 42,
+    "CCode": "KM",
+    "Country": "COMOROS - COMORAN"
+  },
+  {
+    "id": 43,
+    "CCode": "CG",
+    "Country": "CONGO - CONGOLESE"
+  },
+  {
+    "id": 44,
+    "CCode": "CD",
+    "Country": "CONGO, DEM. REP. OF THE - CONGOLESE"
+  },
+  {
+    "id": 45,
+    "CCode": "CR",
+    "Country": "COSTA RICA - COSTA RICAN"
+  },
+  {
+    "id": 46,
+    "CCode": "CI",
+    "Country": "IVORY COAST (COTE D IVOIRE) - IVORIAN"
+  },
+  {
+    "id": 47,
+    "CCode": "HR",
+    "Country": "CROATIA - CROAT OR CROATIAN"
+  },
+  {
+    "id": 48,
+    "CCode": "CU",
+    "Country": "CUBA - CUBAN"
+  },
+  {
+    "id": 49,
+    "CCode": "CY",
+    "Country": "CYPRUS - CYPRIOT"
+  },
+  {
+    "id": 50,
+    "CCode": "CZ",
+    "Country": "CZECH REPUBLIC - CZECH"
+  },
+  {
+    "id": 51,
+    "CCode": "DK",
+    "Country": "DENMARK - DANE OR DANISH"
+  },
+  {
+    "id": 52,
+    "CCode": "DJ",
+    "Country": "DJIBOUTI - DJIBOUTI"
+  },
+  {
+    "id": 53,
+    "CCode": "DM",
+    "Country": "DOMINICA - DOMINICAN"
+  },
+  {
+    "id": 54,
+    "CCode": "DO",
+    "Country": "DOMINICAN REPUBLIC - DOMINICAN"
+  },
+  {
+    "id": 55,
+    "CCode": "EC",
+    "Country": "ECUADOR - ECUADOREAN"
+  },
+  {
+    "id": 56,
+    "CCode": "EG",
+    "Country": "EGYPT - EGYPTIAN"
+  },
+  {
+    "id": 57,
+    "CCode": "SV",
+    "Country": "EL SALVADOR - SALVADORAN"
+  },
+  {
+    "id": 58,
+    "CCode": "GQ",
+    "Country": "EQUATORIAL GUINEA - EQUATORIAL GUINEAN"
+  },
+  {
+    "id": 59,
+    "CCode": "ER",
+    "Country": "ERITREA - ERITREAN"
+  },
+  {
+    "id": 60,
+    "CCode": "EE",
+    "Country": "ESTONIA - ESTONIAN"
+  },
+  {
+    "id": 61,
+    "CCode": "ET",
+    "Country": "ETHIOPIA - ETHIOPIAN"
+  },
+  {
+    "id": 62,
+    "CCode": "FO",
+    "Country": "FAROE ISLANDS - FAROESE"
+  },
+  {
+    "id": 63,
+    "CCode": "FJ",
+    "Country": "FIJI - FIJIAN"
+  },
+  {
+    "id": 64,
+    "CCode": "FI",
+    "Country": "FINLAND - FINN"
+  },
+  {
+    "id": 65,
+    "CCode": "FR",
+    "Country": "FRANCE - FRENCH"
+  },
+  {
+    "id": 66,
+    "CCode": "GA",
+    "Country": "GABON - GABONESE"
+  },
+  {
+    "id": 67,
+    "CCode": "GM",
+    "Country": "GAMBIA, THE - GAMBIAN"
+  },
+  {
+    "id": 68,
+    "CCode": "GE",
+    "Country": "GEORGIA - GEORGIAN"
+  },
+  {
+    "id": 69,
+    "CCode": "DE",
+    "Country": "GERMANY - GERMAN"
+  },
+  {
+    "id": 70,
+    "CCode": "GH",
+    "Country": "GHANA - GHANAIAN"
+  },
+  {
+    "id": 71,
+    "CCode": "GI",
+    "Country": "GIBRALTAR - GIBRALTARIAN"
+  },
+  {
+    "id": 72,
+    "CCode": "GR",
+    "Country": "GREECE - GREEK"
+  },
+  {
+    "id": 73,
+    "CCode": "GD",
+    "Country": "GRENADA - GRENADIAN"
+  },
+  {
+    "id": 74,
+    "CCode": "GU",
+    "Country": "GUAM - GUAMANIAN"
+  },
+  {
+    "id": 75,
+    "CCode": "GT",
+    "Country": "GUATEMALA - GUATEMALAN"
+  },
+  {
+    "id": 76,
+    "CCode": "GG",
+    "Country": "GUERNSEY AND ALDERNEY - SARNIAN "
+  },
+  {
+    "id": 77,
+    "CCode": "GN",
+    "Country": "GUINEA - GUINEAN"
+  },
+  {
+    "id": 78,
+    "CCode": "GW",
+    "Country": "GUINEA-BISSAU - GUINEA-BISSAUAN"
+  },
+  {
+    "id": 79,
+    "CCode": "GY",
+    "Country": "GUYANA - GUYANESE"
+  },
+  {
+    "id": 80,
+    "CCode": "HT",
+    "Country": "HAITI - HAITIAN"
+  },
+  {
+    "id": 81,
+    "CCode": "HN",
+    "Country": "HONDURAS - HONDURAN"
+  },
+  {
+    "id": 82,
+    "CCode": "HK",
+    "Country": "HONG KONG, (CHINA) - HONG KONGESE"
+  },
+  {
+    "id": 83,
+    "CCode": "HU",
+    "Country": "HUNGARY - HUNGARIAN"
+  },
+  {
+    "id": 84,
+    "CCode": "IS",
+    "Country": "ICELAND - ICELANDER"
+  },
+  {
+    "id": 85,
+    "CCode": "IN",
+    "Country": "INDIA - INDIAN"
+  },
+  {
+    "id": 86,
+    "CCode": "ID",
+    "Country": "INDONESIA - INDONESIAN"
+  },
+  {
+    "id": 87,
+    "CCode": "IR",
+    "Country": "IRAN, ISLAMIC REPUBLIC OF - IRANIAN"
+  },
+  {
+    "id": 88,
+    "CCode": "IQ",
+    "Country": "IRAQ - IRAQI"
+  },
+  {
+    "id": 89,
+    "CCode": "IE",
+    "Country": "IRELAND - IRISH"
+  },
+  {
+    "id": 90,
+    "CCode": "IL",
+    "Country": "ISRAEL - ISRAELI"
+  },
+  {
+    "id": 91,
+    "CCode": "IT",
+    "Country": "ITALY - ITALIAN"
+  },
+  {
+    "id": 92,
+    "CCode": "JM",
+    "Country": "JAMAICA - JAMAICAN"
+  },
+  {
+    "id": 93,
+    "CCode": "JP",
+    "Country": "JAPAN - JAPANESE"
+  },
+  {
+    "id": 94,
+    "CCode": "JO",
+    "Country": "JORDAN - JORDANIAN"
+  },
+  {
+    "id": 95,
+    "CCode": "KZ",
+    "Country": "KAZAKHSTAN - KAZAKHSTANI"
+  },
+  {
+    "id": 96,
+    "CCode": "KE",
+    "Country": "KENYA - KENYAN"
+  },
+  {
+    "id": 97,
+    "CCode": "KI",
+    "Country": "KIRIBATI - I-KIRIBATI"
+  },
+  {
+    "id": 98,
+    "CCode": "KP",
+    "Country": "KOREA DEM. PEOPLE`S REP. - NORTH KOREAN"
+  },
+  {
+    "id": 99,
+    "CCode": "KR",
+    "Country": "KOREA, (SOUTH) REPUBLIC OF - SOUTH KOREAN"
+  },
+  {
+    "id": 100,
+    "CCode": "KW",
+    "Country": "KUWAIT - KOSOVAR"
+  },
+  {
+    "id": 101,
+    "CCode": "KG",
+    "Country": "KYRGYZSTAN - KUWAITI"
+  },
+  {
+    "id": 102,
+    "CCode": "LA",
+    "Country": "LAO PEOPLE`S DEM. REP. - KYRGYZ"
+  },
+  {
+    "id": 103,
+    "CCode": "LV",
+    "Country": "LATVIA - LAO OR LAOTIAN"
+  },
+  {
+    "id": 104,
+    "CCode": "LB",
+    "Country": "LEBANON - LATVIAN"
+  },
+  {
+    "id": 105,
+    "CCode": "LS",
+    "Country": "LESOTHO - LEBANESE"
+  },
+  {
+    "id": 106,
+    "CCode": "LR",
+    "Country": "LIBERIA - MOSOTHO"
+  },
+  {
+    "id": 107,
+    "CCode": "LY",
+    "Country": "LIBYAN ARAB JAMAHIRIYA - LIBERIAN"
+  },
+  {
+    "id": 108,
+    "CCode": "LI",
+    "Country": "LIECHTENSTEIN - LIBYAN"
+  },
+  {
+    "id": 109,
+    "CCode": "LT",
+    "Country": "LITHUANIA - LIECHTENSTEINER"
+  },
+  {
+    "id": 110,
+    "CCode": "LU",
+    "Country": "LUXEMBOURG - LITHUANIAN"
+  },
+  {
+    "id": 111,
+    "CCode": "MO",
+    "Country": "MACAO, (CHINA) - LUXEMBOURGER"
+  },
+  {
+    "id": 112,
+    "CCode": "MK",
+    "Country": "MACEDONIA, TFYR - MACEDONIAN"
+  },
+  {
+    "id": 113,
+    "CCode": "MG",
+    "Country": "MADAGASCAR - MALAGASY"
+  },
+  {
+    "id": 114,
+    "CCode": "MW",
+    "Country": "MALAWI - MALAWIAN"
+  },
+  {
+    "id": 115,
+    "CCode": "MY",
+    "Country": "MALAYSIA - MALAYSIAN"
+  },
+  {
+    "id": 116,
+    "CCode": "MV",
+    "Country": "MALDIVES - MALDIVAN"
+  },
+  {
+    "id": 117,
+    "CCode": "ML",
+    "Country": "MALI - MALIAN"
+  },
+  {
+    "id": 118,
+    "CCode": "MT",
+    "Country": "MALTA - MALTESE"
+  },
+  {
+    "id": 119,
+    "CCode": "IM",
+    "Country": "MAN, ISLE OF - MANX"
+  },
+  {
+    "id": 120,
+    "CCode": "MH",
+    "Country": "MARSHALL ISLANDS - MARSHALLESE"
+  },
+  {
+    "id": 121,
+    "CCode": "MR",
+    "Country": "MAURITANIA - MAURITANIAN"
+  },
+  {
+    "id": 122,
+    "CCode": "MU",
+    "Country": "MAURITIUS - MAURITIAN"
+  },
+  {
+    "id": 123,
+    "CCode": "MX",
+    "Country": "MEXICO - MEXICAN"
+  },
+  {
+    "id": 124,
+    "CCode": "FM",
+    "Country": "MICRONESIA, FED. STATES OF - MICRONESIAN"
+  },
+  {
+    "id": 125,
+    "CCode": "MD",
+    "Country": "MOLDOVA, REPUBLIC OF - MOLDOVAN"
+  },
+  {
+    "id": 126,
+    "CCode": "MC",
+    "Country": "MONACO - MONACAN"
+  },
+  {
+    "id": 127,
+    "CCode": "MN",
+    "Country": "MONGOLIA - MONGOLIAN"
+  },
+  {
+    "id": 128,
+    "CCode": "MA",
+    "Country": "MOROCCO - MOROCCAN"
+  },
+  {
+    "id": 129,
+    "CCode": "MZ",
+    "Country": "MOZAMBIQUE - MOZAMBICAN"
+  },
+  {
+    "id": 130,
+    "CCode": "MM",
+    "Country": "MYANMAR (EX-BURMA) - BURMESE"
+  },
+  {
+    "id": 131,
+    "CCode": "NA",
+    "Country": "NAMIBIA - NAMIBIAN"
+  },
+  {
+    "id": 132,
+    "CCode": "NR",
+    "Country": "NAURU - NAURUAN"
+  },
+  {
+    "id": 133,
+    "CCode": "NP",
+    "Country": "NEPAL - NEPALESE"
+  },
+  {
+    "id": 134,
+    "CCode": "NL",
+    "Country": "NETHERLANDS - NETHERLANDER"
+  },
+  {
+    "id": 135,
+    "CCode": "NZ",
+    "Country": "NEW ZEALAND - NEW ZEALANDER"
+  },
+  {
+    "id": 136,
+    "CCode": "NI",
+    "Country": "NICARAGUA - NICARAGUAN"
+  },
+  {
+    "id": 137,
+    "CCode": "NE",
+    "Country": "NIGER - NIGERIEN"
+  },
+  {
+    "id": 138,
+    "CCode": "NG",
+    "Country": "NIGERIA - NIGERIAN"
+  },
+  {
+    "id": 139,
+    "CCode": "NO",
+    "Country": "NORWAY - NORWEGIAN"
+  },
+  {
+    "id": 140,
+    "CCode": "OM",
+    "Country": "OMAN - OMANI"
+  },
+  {
+    "id": 141,
+    "CCode": "PK",
+    "Country": "PAKISTAN - PAKISTANI"
+  },
+  {
+    "id": 142,
+    "CCode": "PW",
+    "Country": "PALAU - PALAUAN"
+  },
+  {
+    "id": 143,
+    "CCode": "PS",
+    "Country": "PALESTINIAN TERRITORY - PALESTINIAN"
+  },
+  {
+    "id": 144,
+    "CCode": "PA",
+    "Country": "PANAMA - PANAMANIAN"
+  },
+  {
+    "id": 145,
+    "CCode": "PG",
+    "Country": "PAPUA NEW GUINEA - PAPUA NEW GUINEAN"
+  },
+  {
+    "id": 146,
+    "CCode": "PY",
+    "Country": "PARAGUAY - PARAGUAYAN"
+  },
+  {
+    "id": 147,
+    "CCode": "PE",
+    "Country": "PERU - PERUVIAN"
+  },
+  {
+    "id": 148,
+    "CCode": "PL",
+    "Country": "POLAND - POLE OR POLISH"
+  },
+  {
+    "id": 149,
+    "CCode": "PT",
+    "Country": "PORTUGAL - PORTUGUESE"
+  },
+  {
+    "id": 150,
+    "CCode": "PR",
+    "Country": "PUERTO RICO - PUERTO RICAN"
+  },
+  {
+    "id": 151,
+    "CCode": "QA",
+    "Country": "QATAR - QATARI"
+  },
+  {
+    "id": 152,
+    "CCode": "RO",
+    "Country": "ROMANIA - ROMANIAN"
+  },
+  {
+    "id": 153,
+    "CCode": "RU",
+    "Country": "RUSSIA (RUSSIAN FED.) - RUSSIAN"
+  },
+  {
+    "id": 154,
+    "CCode": "RW",
+    "Country": "RWANDA - RWANDAN"
+  },
+  {
+    "id": 155,
+    "CCode": "KN",
+    "Country": "SAINT KITTS AND NEVIS - KITTIAN AND NEVISIAN"
+  },
+  {
+    "id": 156,
+    "CCode": "LC",
+    "Country": "SAINT LUCIA - SAINT LUCIAN"
+  },
+  {
+    "id": 157,
+    "CCode": "WS",
+    "Country": "SAMOA - SAMOAN"
+  },
+  {
+    "id": 158,
+    "CCode": "SM",
+    "Country": "SAN MARINO - SAMMARINESE"
+  },
+  {
+    "id": 159,
+    "CCode": "ST",
+    "Country": "SAO TOME AND PRINCIPE - SAO TOMEAN"
+  },
+  {
+    "id": 160,
+    "CCode": "SA",
+    "Country": "SAUDI ARABIA - SAUDI ARABIAN"
+  },
+  {
+    "id": 161,
+    "CCode": "SN",
+    "Country": "SENEGAL - SENEGALESE"
+  },
+  {
+    "id": 162,
+    "CCode": "RS",
+    "Country": "SERBIA - SERBIAN"
+  },
+  {
+    "id": 163,
+    "CCode": "SC",
+    "Country": "SEYCHELLES - SEYCHELLOIS"
+  },
+  {
+    "id": 164,
+    "CCode": "SL",
+    "Country": "SIERRA LEONE - SIERRA LEONEAN"
+  },
+  {
+    "id": 165,
+    "CCode": "SG",
+    "Country": "SINGAPORE - SINGAPOREAN"
+  },
+  {
+    "id": 166,
+    "CCode": "SK",
+    "Country": "SLOVAKIA - SLOVAKIAN"
+  },
+  {
+    "id": 167,
+    "CCode": "SI",
+    "Country": "SLOVENIA - SLOVENIAN"
+  },
+  {
+    "id": 168,
+    "CCode": "SB",
+    "Country": "SOLOMON ISLANDS - SOLOMON ISLANDER"
+  },
+  {
+    "id": 169,
+    "CCode": "SO",
+    "Country": "SOMALIA - SOMALI"
+  },
+  {
+    "id": 170,
+    "CCode": "ZA",
+    "Country": "SOUTH AFRICA - SOUTH AFRICAN"
+  },
+  {
+    "id": 171,
+    "CCode": "SS",
+    "Country": "SOUTH SUDAN - SUDANESE"
+  },
+  {
+    "id": 172,
+    "CCode": "ES",
+    "Country": "SPAIN - SPANISH"
+  },
+  {
+    "id": 173,
+    "CCode": "LK",
+    "Country": "SRI LANKA (EX-CEILAN) - SRI LANKAN"
+  },
+  {
+    "id": 174,
+    "CCode": "SD",
+    "Country": "SUDAN - SUDANESE"
+  },
+  {
+    "id": 175,
+    "CCode": "SR",
+    "Country": "SURINAME - SURINAMER"
+  },
+  {
+    "id": 176,
+    "CCode": "SZ",
+    "Country": "SWAZILAND - SWAZI"
+  },
+  {
+    "id": 177,
+    "CCode": "SE",
+    "Country": "SWEDEN - SWEDE OR SWEDISH"
+  },
+  {
+    "id": 178,
+    "CCode": "CH",
+    "Country": "SWITZERLAND - SWISS"
+  },
+  {
+    "id": 179,
+    "CCode": "SY",
+    "Country": "SYRIAN ARAB REPUBLIC - SYRIAN"
+  },
+  {
+    "id": 180,
+    "CCode": "TW",
+    "Country": "TAIWAN - TAIWANESE"
+  },
+  {
+    "id": 181,
+    "CCode": "TJ",
+    "Country": "TAJIKISTAN - TAJIK OR TADZHIK"
+  },
+  {
+    "id": 182,
+    "CCode": "TZ",
+    "Country": "TANZANIA, UNITED REP. OF - TANZANIAN"
+  },
+  {
+    "id": 183,
+    "CCode": "TH",
+    "Country": "THAILAND - THAI"
+  },
+  {
+    "id": 184,
+    "CCode": "TG",
+    "Country": "TOGO - TOGOLESE"
+  },
+  {
+    "id": 185,
+    "CCode": "TO",
+    "Country": "TONGA - TONGAN"
+  },
+  {
+    "id": 186,
+    "CCode": "TT",
+    "Country": "TRINIDAD & TOBAGO - TOBAGONIAN"
+  },
+  {
+    "id": 187,
+    "CCode": "TN",
+    "Country": "TUNISIA - TUNISIAN"
+  },
+  {
+    "id": 188,
+    "CCode": "TR",
+    "Country": "TURKEY - TURKISH"
+  },
+  {
+    "id": 189,
+    "CCode": "TM",
+    "Country": "TURKMENISTAN - TURKMEN"
+  },
+  {
+    "id": 190,
+    "CCode": "TV",
+    "Country": "TUVALU - TUVALUAN"
+  },
+  {
+    "id": 191,
+    "CCode": "UG",
+    "Country": "UGANDA - UGANDAN"
+  },
+  {
+    "id": 192,
+    "CCode": "UA",
+    "Country": "UKRAINE - UKRAINIAN"
+  },
+  {
+    "id": 193,
+    "CCode": "AE",
+    "Country": "UNITED ARAB EMIRATES - EMIRIAN"
+  },
+  {
+    "id": 194,
+    "CCode": "GB",
+    "Country": "UNITED KINGDOM - BRITISH"
+  },
+  {
+    "id": 195,
+    "CCode": "US",
+    "Country": "UNITED STATES - AMERICAN"
+  },
+  {
+    "id": 196,
+    "CCode": "UY",
+    "Country": "URUGUAY - URUGUAYAN"
+  },
+  {
+    "id": 197,
+    "CCode": "UZ",
+    "Country": "UZBEKISTAN - UZBEKISTANI"
+  },
+  {
+    "id": 198,
+    "CCode": "VU",
+    "Country": "VANUATU - NI-VANUATU"
+  },
+  {
+    "id": 199,
+    "CCode": "VE",
+    "Country": "VENEZUELA - VENEZUELAN"
+  },
+  {
+    "id": 200,
+    "CCode": "VN",
+    "Country": "VIET NAM - VIETNAMESE"
+  },
+  {
+    "id": 201,
+    "CCode": "YE",
+    "Country": "YEMEN - YEMENI"
+  },
+  {
+    "id": 202,
+    "CCode": "ZM",
+    "Country": "ZAMBIA - ZAMBIAN"
+  },
+  {
+    "id": 203,
+    "CCode": "ZW",
+    "Country": "ZIMBABWE - ZIMBABWEAN"
+  }
+]

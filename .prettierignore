@@ -1,0 +1,11 @@
+coverage
+dist
+android
+ios
+.jest
+ci-scripts
+vendor
+eslint_report.json
+apps/wallet/report.json
+.cache
+.husky

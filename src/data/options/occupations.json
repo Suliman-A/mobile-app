@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "OCode": 2,
+    "OValue": "Self-Employed",
+    "Occupation": "Self-Employed",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 2,
+    "OCode": 3,
+    "OValue": "Unemployed",
+    "Occupation": "Unemployed",
+    "PositionRequired": "N",
+    "EmployerRequired": "N",
+    "Status": 0
+  },
+  {
+    "id": 3,
+    "OCode": 4,
+    "OValue": "Retired",
+    "Occupation": "Retired",
+    "PositionRequired": "N",
+    "EmployerRequired": "N",
+    "Status": 0
+  },
+  {
+    "id": 4,
+    "OCode": 5,
+    "OValue": "Domestic Helper",
+    "Occupation": "Domestic Helper ",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 5,
+    "OCode": 6,
+    "OValue": "Student",
+    "Occupation": "Student",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 6,
+    "OCode": 11,
+    "OValue": "Sales/Insurance/Real Estate",
+    "Occupation": "Sales/Insurance/Real Estate Professional",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 7,
+    "OCode": 15,
+    "OValue": "Law Enforcement/Military",
+    "Occupation": "Law Enforcement/Military Professional",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 8,
+    "OCode": 60,
+    "OValue": "Housewife/Child Care",
+    "Occupation": "Housewife/Child Care",
+    "PositionRequired": "N",
+    "EmployerRequired": "N",
+    "Status": 0
+  },
+  {
+    "id": 9,
+    "OCode": 190,
+    "OValue": "Airline/Maritime Employee",
+    "Occupation": "AIRLINE OR MARITIME EMPLOYEE",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 10,
+    "OCode": 191,
+    "OValue": "Art/Entertainment/Media/Sports",
+    "Occupation": "Art/Entertainment/Media Professional",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 11,
+    "OCode": 192,
+    "OValue": "Civil/Government Employee",
+    "Occupation": "Civil/Government Employee ",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 12,
+    "OCode": 193,
+    "OValue": "Driver",
+    "Occupation": "Driver ",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 13,
+    "OCode": 194,
+    "OValue": "Teacher/Educator",
+    "Occupation": "Teacher/Educator",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 14,
+    "OCode": 195,
+    "OValue": "Hotel/Restaurant/Leisure",
+    "Occupation": "Hotel/Restaurant/Leisure Services Employee",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 15,
+    "OCode": 196,
+    "OValue": "IT and Tech Professional",
+    "Occupation": "IT and Tech Professional",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 16,
+    "OCode": 197,
+    "OValue": "Laborer-Agriculture",
+    "Occupation": "Laborer-Agriculture",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 17,
+    "OCode": 198,
+    "OValue": "Laborer-Construction",
+    "Occupation": "Laborer-Construction",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 18,
+    "OCode": 199,
+    "OValue": "Laborer-Manufacturing",
+    "Occupation": "Laborer-Manufacturing",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 19,
+    "OCode": 200,
+    "OValue": "Laborer- Oil/Gas/Mining",
+    "Occupation": "Laborer- Oil/Gas/Mining/Forestry",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 20,
+    "OCode": 201,
+    "OValue": "Medical/Health Care",
+    "Occupation": "Medical and Health Care Professional ",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 21,
+    "OCode": 202,
+    "OValue": "Non-profit/Volunteer",
+    "Occupation": "Non-profit/Volunteer",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 22,
+    "OCode": 203,
+    "OValue": "Cosmetic/Personal Care",
+    "Occupation": "Cosmetic/Personal Care Services",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 23,
+    "OCode": 204,
+    "OValue": "Office Professional",
+    "Occupation": "Office Professional",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 24,
+    "OCode": 205,
+    "OValue": "Religious/Church Servant",
+    "Occupation": "Religious/Church Servant",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 25,
+    "OCode": 206,
+    "OValue": "Retail Sales",
+    "Occupation": "Retail Sales",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 26,
+    "OCode": 207,
+    "OValue": "Science/Research Professional",
+    "Occupation": "Science/Research Professional",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 27,
+    "OCode": 208,
+    "OValue": "Security Guard",
+    "Occupation": "Security Guard",
+    "PositionRequired": "N",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 28,
+    "OCode": 209,
+    "OValue": "Skilled Trade/Specialist",
+    "Occupation": "Skilled Trade/Specialist",
+    "PositionRequired": "Y",
+    "EmployerRequired": "Y",
+    "Status": 0
+  },
+  {
+    "id": 30,
+    "OCode": 210,
+    "OValue": "Prof Svc Practitioner",
+    "Occupation": "Professional Service Practitioner",
+    "PositionRequired": "Y",
+    "EmployerRequired": "N",
+    "Status": 0
+  }
+]

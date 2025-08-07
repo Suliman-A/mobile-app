@@ -1,0 +1,256 @@
+{
+  "primary_id": [
+    {
+      "id": 29,
+      "IDType": "Philippine Identification Card (National ID)",
+      "IDCode": 32,
+      "WU_IDType": "",
+      "WithExpiry": "N",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 1,
+      "IDType": "Driver's License",
+      "IDCode": 1,
+      "WU_IDType": "C",
+      "WithExpiry": "Y",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 2,
+      "IDType": "Alien Certificate of Registration",
+      "IDCode": 2,
+      "WU_IDType": "5",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 3,
+      "IDType": "Passport",
+      "IDCode": 3,
+      "WU_IDType": "A",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 7,
+      "IDType": "Social Security System (SSS) Card",
+      "IDCode": 7,
+      "WU_IDType": "3",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 10,
+      "IDType": "Professional Regulations Commission (PRC) ID",
+      "IDCode": 10,
+      "WU_IDType": "V",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 11,
+      "IDType": "Postal ID",
+      "IDCode": 11,
+      "WU_IDType": "D",
+      "WithExpiry": "Y",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 18,
+      "IDType": "Integrated Bar of the Philippines (IBP) ID",
+      "IDCode": 19,
+      "WU_IDType": "1",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    },
+    {
+      "id": 24,
+      "IDType": "Unified MultiPurpose ID (UMID)",
+      "IDCode": 27,
+      "WU_IDType": "9",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Primary"
+    }
+  ],
+  "secondary_id": [
+    {
+      "id": 4,
+      "IDType": "Employment ID (Government and Private)",
+      "IDCode": 4,
+      "WU_IDType": "6",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 5,
+      "IDType": "National Bureau of Investigation (NBI) Clearance",
+      "IDCode": 5,
+      "WU_IDType": "I",
+      "WithExpiry": "Y",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 6,
+      "IDType": "Police Clearance Certificate (Electronic)",
+      "IDCode": 6,
+      "WU_IDType": "2",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 8,
+      "IDType": "Government Service Insurance System (GSIS) e-Card",
+      "IDCode": 8,
+      "WU_IDType": "N",
+      "WithExpiry": "Y",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 9,
+      "IDType": "Taxpayer's ID (TIN ID)",
+      "IDCode": 9,
+      "WU_IDType": "7",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 13,
+      "IDType": "Senior Citizen Card",
+      "IDCode": 13,
+      "WU_IDType": "W",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 14,
+      "IDType": "Overseas Workers Welfare Administration (OWWA) ID",
+      "IDCode": 14,
+      "WU_IDType": "E",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 15,
+      "IDType": "OFW ID",
+      "IDCode": 15,
+      "WU_IDType": "4",
+      "WithExpiry": "Y",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 16,
+      "IDType": "Seaman's Book",
+      "IDCode": 16,
+      "WU_IDType": "H",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 17,
+      "IDType": "Disabled Person Cert or ID NCWDP",
+      "IDCode": 18,
+      "WU_IDType": "R",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 19,
+      "IDType": "Student ID",
+      "IDCode": 21,
+      "WU_IDType": "X",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 20,
+      "IDType": "Barangay Certification",
+      "IDCode": 22,
+      "WU_IDType": "8",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 21,
+      "IDType": "DSWD Certificate",
+      "IDCode": 23,
+      "WU_IDType": "U",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 23,
+      "IDType": "National ID or Gov't Office or GOCC ID",
+      "IDCode": 26,
+      "WU_IDType": "B",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 28,
+      "IDType": "Philhealth ID",
+      "IDCode": 31,
+      "WU_IDType": "",
+      "WithExpiry": "Y",
+      "WithIssuance": "Y",
+      "WithPhoto": "Y",
+      "Category": "Secondary"
+    },
+    {
+      "id": 32,
+      "IDType": "PagIBIG Loyalty Card",
+      "IDCode": 35,
+      "WU_IDType": "",
+      "WithExpiry": "N",
+      "WithIssuance": "N",
+      "WithPhoto": "N",
+      "Category": "Secondary"
+    }
+  ]
+}

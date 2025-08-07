@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "SOFCode": 1,
+    "SourceOfFund": "Salary"
+  },
+  {
+    "id": 2,
+    "SOFCode": 2,
+    "SourceOfFund": "Savings"
+  },
+  {
+    "id": 3,
+    "SOFCode": 3,
+    "SourceOfFund": "Gift"
+  },
+  {
+    "id": 4,
+    "SOFCode": 4,
+    "SourceOfFund": "Inheritance"
+  },
+  {
+    "id": 5,
+    "SOFCode": 7,
+    "SourceOfFund": "Pension/Government/Welfare"
+  },
+  {
+    "id": 6,
+    "SOFCode": 10,
+    "SourceOfFund": "Borrowed Funds/Loan"
+  },
+  {
+    "id": 7,
+    "SOFCode": 11,
+    "SourceOfFund": "Charitable Donations"
+  },
+  {
+    "id": 8,
+    "SOFCode": 12,
+    "SourceOfFund": "Cash Tips"
+  },
+  {
+    "id": 9,
+    "SOFCode": 13,
+    "SourceOfFund": "Investment Income"
+  },
+  {
+    "id": 10,
+    "SOFCode": 14,
+    "SourceOfFund": "Sale of Goods/Property/Services"
+  }
+]
